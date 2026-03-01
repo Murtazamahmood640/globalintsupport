@@ -105,7 +105,7 @@ export default function ServicesPage() {
                         <img
                           src={brand.logo}
                           alt={brand.name}
-                          className="w-14 h-14 sm:w-16 sm:h-16 mx-auto mb-3 object-contain filter brightness-0 invert group-hover:brightness-100 group-hover:invert-0 transition-all duration-300"
+                          className="w-14 h-14 sm:w-16 sm:h-16 mx-auto mb-3 object-contain    group-hover:brightness-100 group-hover:invert-0 transition-all duration-300"
                           onError={(e) => { e.currentTarget.style.display = 'none'; e.currentTarget.nextElementSibling && ((e.currentTarget.nextElementSibling as HTMLElement).style.display = 'flex'); }}
                         />
                       ) : null}
